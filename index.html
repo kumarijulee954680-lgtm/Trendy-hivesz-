@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trendy Hives — For Teens & Gen Z</title>
+  <meta name="description" content="Trendy Hives: curated trending fashion, tech & lifestyle pieces for teenagers and Gen Z. Discover what's viral, save favorites, and shop with friends." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="theme-color" content="#FF6B6B">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Trendy Hives</a>
+
+      <div class="search-wrap">
+        <input id="searchInput" placeholder="Search trends, e.g. 'streetwear', 'aesthetic'..." aria-label="Search products">
+      </div>
+
+      <div class="controls">
+        <button id="darkToggle" aria-label="Toggle dark mode">🌙</button>
+        <button id="cartBtn" aria-label="Open cart">🛍 <span id="cartCount" class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Find What’s Trending — Curated for Teens & Gen Z</h1>
+        <p>Daily drops, viral picks, and affordable fits. Swipe, save, and share with friends.</p>
+        <div class="cta-row">
+          <button id="browseBtn" class="btn primary">Shop Trending</button>
+          <a href="#newsletter" class="btn ghost">Get Drops & Promo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters container">
+      <div class="filter-left">
+        <div class="categories" role="tablist" aria-label="Product categories">
+          <button data-category="all" class="category active">All</button>
+          <button data-category="fashion" class="category">Fashion</button>
+          <button data-category="tech" class="category">Tech</button>
+          <button data-category="beauty" class="category">Beauty</button>
+          <button data-category="accessories" class="category">Accessories</button>
+          <button data-category="room" class="category">Room & Aesthetic</button>
+        </div>
+      </div>
+      <div class="filter-right">
+        <label for="sort">Sort</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+          <option value="newest">Newest</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="products container" id="products"></section>
+
+    <section class="newsletter container" id="newsletter">
+      <div class="newsletter-card">
+        <h2>Be the first to get drops</h2>
+        <p>Exclusive early access, TikTok drops, and student promos.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input id="emailInput" type="email" placeholder="your@email.com" required>
+          <button class="btn primary">Subscribe</button>
+        </form>
+        <p class="micro">We’ll send only the good stuff. No spam.</p>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total">Total: $<span id="cartTotal">0.00</span></div>
+      <button id="checkoutBtn" class="btn primary">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Trendy Hives</strong>
+        <p>Trends curated for Gen Z & teens. Built with vibes.</p>
+      </div>
+      <nav>
+        <a href="#">About</a>
+        <a href="#">Shipping</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
